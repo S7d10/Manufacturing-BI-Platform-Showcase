@@ -5,6 +5,8 @@
 >
 > 🔒 **الكود المصدري خاص.** هذه الصفحة للعرض فقط. للعرض المباشر أو الاستفسارات التجارية تواصل معي على **s7.bayoud@gmail.com**.
 
+![Platform overview](screenshots/cover.png)
+
 ---
 
 ## 📌 Overview | نظرة عامة
@@ -24,6 +26,27 @@
 | Planning | التخطيط | Plans vs. actual |
 | Warehouses | المستودعات | Stock levels and inventory movement |
 | Sales | المبيعات | Sales performance, top products and customers, AI insights |
+
+---
+
+## 📸 Screenshots | صور من المشروع
+
+**Web dashboard | الموقع**
+![Website](screenshots/website.png)
+
+**Production | الإنتاج**
+![Production](screenshots/production.png)
+
+**Purchasing | المشتريات**
+![Purchasing](screenshots/purchasing.png)
+
+**Planning | التخطيط**
+![Planning](screenshots/planning.png)
+
+**Warehouses | المستودعات**
+![Warehouses](screenshots/warehouses.png)
+
+> All data shown is fictional sample data. | جميع البيانات المعروضة تجريبية.
 
 ---
 
